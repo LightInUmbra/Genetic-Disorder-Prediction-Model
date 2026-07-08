@@ -2,7 +2,7 @@
 
 A machine learning tool that predicts the likely category of genetic disorder — mitochondrial, multifactorial, or single-gene inheritance — from patient clinical and family history data, with SHAP-based explanations for each prediction.
 
-Built as a research project using the ["Of Genomes and Genetics"](https://www.kaggle.com/datasets/aibuzz/predict-the-genetic-disorders-datasetof-genomes-and-genetics) dataset.
+Built as a research project using the ["Of Genomes and Genetics"](https://www.kaggle.com/datasets/aryarishabh/of-genomes-and-genetics-hackerearth-ml-challenge/data) dataset.
 
 ## What it does
 
