@@ -33,7 +33,7 @@ clf.evaluate(clf.X_test, clf.y_test, target_le)
 # Step 4: Save
 clf.save(MODEL_PATH)
 
-"""# Step 5: User prediction
+# Step 5: User prediction
 print("\nHow would you like to run a prediction?")
 print("  1. Enter patient data manually")
 print("  2. Load a CSV file")
@@ -45,7 +45,7 @@ elif choice == "2":
     path = input("CSV file path: ").strip()
     predict_from_csv(path, clf, target_le)
 else:
-    print("Invalid choice.")"""
+    print("Invalid choice.")
 
 # Check what the model's feature importances look like
 # This tells us which features are actually doing the heavy lifting
